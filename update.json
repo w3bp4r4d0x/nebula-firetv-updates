@@ -1,19 +1,21 @@
 {
-  "apps": {
-    "movy": {
-      "versionCode": 6,
-      "versionName": "0.2.4",
-      "apk": "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.4/movy-0.2.4.apk",
-      "sha256": "b2dd4ea8ff6eef03821162b5c791e5ed16c868b5ee5d4e9fbc49512e1bb108a8",
-      "notes": "Movy confirma los cambios grandes de sincronía con el audio reciente. Usa «Restablecer sincronía» para borrar el desfase guardado de un episodio. Incluye títulos originales y nuevos ajustes de vistas previas y PIN en Adultos."
-    },
-    "nebula": {
-      "versionCode": 5,
-      "versionName": "0.2.3",
-      "apk": "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.3/nebula-0.2.3.apk",
-      "sha256": "8e62278a5bdcced37e1e0128ffb89e8404e77c68e317b6885736fcfec4494562",
-      "notes": "Si Movy no carga, la app prueba sola entre 13 servidores de respaldo. El bloqueador de anuncios ya no deja el video cargando para siempre. Nueva sección Adultos, protegida con un PIN que creas tú. En el menú del reproductor hay un reproductor nativo de prueba, más liviano."
-    }
-  },
-  "domains": {}
+    "apps":  {
+                 "movy":  {
+                              "versionCode":  7,
+                              "versionName":  "0.2.5",
+                              "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.5/movy-0.2.5.apk",
+                              "sha256":  "b79bfea4cb57a1bcfce7a37c64c259fb679054154927f5a7bee91d7ea1aab6d0",
+                              "notes":  "Movy: en las series aparece el botón «Saltar intro» (o «Saltar resumen»); OK salta y Atrás lo quita. La tarjeta del siguiente episodio sale al empezar los créditos. El anime y las series coreanas vuelven a mostrar su título en letras latinas. Adultos: categorías, búsqueda, vistas previas y bloqueo con PIN configurable."
+                          },
+                 "nebula":  {
+                                "versionCode":  7,
+                                "versionName":  "0.2.5",
+                                "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.5/nebula-0.2.5.apk",
+                                "sha256":  "880af70f3e04f8c53363b0de98c2c961bef61d23d81e8d5ab6978c34a1eeace3",
+                                "notes":  "Movy: en las series aparece el botón «Saltar intro» (o «Saltar resumen»); OK salta y Atrás lo quita. La tarjeta del siguiente episodio sale al empezar los créditos. El anime y las series coreanas vuelven a mostrar su título en letras latinas. Adultos: categorías, búsqueda, vistas previas y bloqueo con PIN configurable."
+                            }
+             },
+    "domains":  {
+
+                }
 }
