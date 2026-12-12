@@ -1,18 +1,18 @@
 {
     "apps":  {
                  "movy":  {
-                              "versionCode":  7,
-                              "versionName":  "0.2.5",
-                              "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.5/movy-0.2.5.apk",
-                              "sha256":  "b79bfea4cb57a1bcfce7a37c64c259fb679054154927f5a7bee91d7ea1aab6d0",
-                              "notes":  "Movy: en las series aparece el botón «Saltar intro» (o «Saltar resumen»); OK salta y Atrás lo quita. La tarjeta del siguiente episodio sale al empezar los créditos. El anime y las series coreanas vuelven a mostrar su título en letras latinas. Adultos: categorías, búsqueda, vistas previas y bloqueo con PIN configurable."
+                              "versionCode":  8,
+                              "versionName":  "0.2.6",
+                              "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.6/movy-0.2.6.apk",
+                              "sha256":  "0581029a2c1e825ba796c01ebfd8d94d67f98cc605cf01882a5485a5ecc44f2e",
+                              "notes":  "Movy: nuevo «¿Qué veo hoy?» (el dado de arriba) y calendario con los próximos episodios de tus series. En el reproductor: temporizador para dormir y modo nocturno (en las opciones), el siguiente episodio arranca casi enseguida y «Continuar viendo» abre el video más rápido. Las películas de una saga muestran todas sus partes en orden. En Buscar se puede escribir con el teléfono (código QR)."
                           },
                  "nebula":  {
-                                "versionCode":  7,
-                                "versionName":  "0.2.5",
-                                "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.5/nebula-0.2.5.apk",
-                                "sha256":  "880af70f3e04f8c53363b0de98c2c961bef61d23d81e8d5ab6978c34a1eeace3",
-                                "notes":  "Movy: en las series aparece el botón «Saltar intro» (o «Saltar resumen»); OK salta y Atrás lo quita. La tarjeta del siguiente episodio sale al empezar los créditos. El anime y las series coreanas vuelven a mostrar su título en letras latinas. Adultos: categorías, búsqueda, vistas previas y bloqueo con PIN configurable."
+                                "versionCode":  8,
+                                "versionName":  "0.2.6",
+                                "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.6/nebula-0.2.6.apk",
+                                "sha256":  "2ea1b0bed5bd3ecec7dca402a39f53061f01d44c91a0b25650598b216b421119",
+                                "notes":  "Movy: nuevo «¿Qué veo hoy?» (el dado de arriba) y calendario con los próximos episodios de tus series. En el reproductor: temporizador para dormir y modo nocturno (en las opciones), el siguiente episodio arranca casi enseguida y «Continuar viendo» abre el video más rápido. Las películas de una saga muestran todas sus partes en orden. En Buscar se puede escribir con el teléfono (código QR)."
                             }
              },
     "domains":  {
