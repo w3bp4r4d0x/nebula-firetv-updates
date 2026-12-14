@@ -1,18 +1,18 @@
 {
     "apps":  {
                  "movy":  {
-                              "versionCode":  8,
-                              "versionName":  "0.2.6",
-                              "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.6/movy-0.2.6.apk",
-                              "sha256":  "0581029a2c1e825ba796c01ebfd8d94d67f98cc605cf01882a5485a5ecc44f2e",
-                              "notes":  "Movy: nuevo «¿Qué veo hoy?» (el dado de arriba) y calendario con los próximos episodios de tus series. En el reproductor: temporizador para dormir y modo nocturno (en las opciones), el siguiente episodio arranca casi enseguida y «Continuar viendo» abre el video más rápido. Las películas de una saga muestran todas sus partes en orden. En Buscar se puede escribir con el teléfono (código QR)."
+                              "versionCode":  9,
+                              "versionName":  "0.2.7",
+                              "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.7/movy-0.2.7.apk",
+                              "sha256":  "0a154d715b04704bb60ac4cbae0a7c5afc4040094bd18b1fc562808f8830eeb2",
+                              "notes":  "Subtítulos: se corrigen solos cuando el video va más rápido y recuerdan su ajuste en cada serie. Si no hay en español, se traducen automáticamente. Más subtítulos gracias a OpenSubtitles. Títulos como Steven Universe ahora se ven en el reproductor nativo."
                           },
                  "nebula":  {
-                                "versionCode":  8,
-                                "versionName":  "0.2.6",
-                                "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.6/nebula-0.2.6.apk",
-                                "sha256":  "2ea1b0bed5bd3ecec7dca402a39f53061f01d44c91a0b25650598b216b421119",
-                                "notes":  "Movy: nuevo «¿Qué veo hoy?» (el dado de arriba) y calendario con los próximos episodios de tus series. En el reproductor: temporizador para dormir y modo nocturno (en las opciones), el siguiente episodio arranca casi enseguida y «Continuar viendo» abre el video más rápido. Las películas de una saga muestran todas sus partes en orden. En Buscar se puede escribir con el teléfono (código QR)."
+                                "versionCode":  9,
+                                "versionName":  "0.2.7",
+                                "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.7/nebula-0.2.7.apk",
+                                "sha256":  "f26aec8b1a46f6e575759136ec93d8321ca3120622868d9b2eb96603047fd795",
+                                "notes":  "Subtítulos: se corrigen solos cuando el video va más rápido y recuerdan su ajuste en cada serie. Si no hay en español, se traducen automáticamente. Más subtítulos gracias a OpenSubtitles. Títulos como Steven Universe ahora se ven en el reproductor nativo."
                             }
              },
     "domains":  {
