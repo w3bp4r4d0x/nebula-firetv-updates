@@ -1,18 +1,18 @@
 {
     "apps":  {
                  "movy":  {
-                              "versionCode":  9,
-                              "versionName":  "0.2.7",
-                              "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.7/movy-0.2.7.apk",
-                              "sha256":  "0a154d715b04704bb60ac4cbae0a7c5afc4040094bd18b1fc562808f8830eeb2",
-                              "notes":  "Subtítulos: se corrigen solos cuando el video va más rápido y recuerdan su ajuste en cada serie. Si no hay en español, se traducen automáticamente. Más subtítulos gracias a OpenSubtitles. Títulos como Steven Universe ahora se ven en el reproductor nativo."
+                              "versionCode":  10,
+                              "versionName":  "0.2.8",
+                              "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.8/movy-0.2.8.apk",
+                              "sha256":  "8e6edb2cbb106a1aa59684e62433fb10557c90134661c7f052c811557548c915",
+                              "notes":  "Nuevos controles del reproductor al estilo Netflix: barra abajo con Audio y subtítulos, Siguiente episodio, Temporizador, Modo nocturno y Más. La sincronía y la apariencia de los subtítulos se ajustan mirándolos. Steven Universe ahora abre el episodio correcto."
                           },
                  "nebula":  {
-                                "versionCode":  9,
-                                "versionName":  "0.2.7",
-                                "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.7/nebula-0.2.7.apk",
-                                "sha256":  "f26aec8b1a46f6e575759136ec93d8321ca3120622868d9b2eb96603047fd795",
-                                "notes":  "Subtítulos: se corrigen solos cuando el video va más rápido y recuerdan su ajuste en cada serie. Si no hay en español, se traducen automáticamente. Más subtítulos gracias a OpenSubtitles. Títulos como Steven Universe ahora se ven en el reproductor nativo."
+                                "versionCode":  10,
+                                "versionName":  "0.2.8",
+                                "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.8/nebula-0.2.8.apk",
+                                "sha256":  "995f393731a4fbcc08e3d7494dc5c07af93e31b30f5fe714737a1db065c3403c",
+                                "notes":  "Nuevos controles del reproductor al estilo Netflix: barra abajo con Audio y subtítulos, Siguiente episodio, Temporizador, Modo nocturno y Más. La sincronía y la apariencia de los subtítulos se ajustan mirándolos. Steven Universe ahora abre el episodio correcto."
                             }
              },
     "domains":  {
