@@ -1,18 +1,18 @@
 {
     "apps":  {
                  "movy":  {
-                              "versionCode":  10,
-                              "versionName":  "0.2.8",
-                              "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.8/movy-0.2.8.apk",
-                              "sha256":  "8e6edb2cbb106a1aa59684e62433fb10557c90134661c7f052c811557548c915",
-                              "notes":  "Nuevos controles del reproductor al estilo Netflix: barra abajo con Audio y subtítulos, Siguiente episodio, Temporizador, Modo nocturno y Más. La sincronía y la apariencia de los subtítulos se ajustan mirándolos. Steven Universe ahora abre el episodio correcto."
+                              "versionCode":  11,
+                              "versionName":  "0.2.9",
+                              "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.9/movy-0.2.9.apk",
+                              "sha256":  "462c78bf9f999061943709a5877c388b630182b02e057233086204262fea7649",
+                              "notes":  "Si el video que pone el servidor es de otro episodio, el reproductor lo nota por los subtítulos y ofrece ir al correcto. Si un servidor tiene el video dañado, ahora se pasa solo al siguiente en vez de quedarse sin poder verlo."
                           },
                  "nebula":  {
-                                "versionCode":  10,
-                                "versionName":  "0.2.8",
-                                "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.8/nebula-0.2.8.apk",
-                                "sha256":  "995f393731a4fbcc08e3d7494dc5c07af93e31b30f5fe714737a1db065c3403c",
-                                "notes":  "Nuevos controles del reproductor al estilo Netflix: barra abajo con Audio y subtítulos, Siguiente episodio, Temporizador, Modo nocturno y Más. La sincronía y la apariencia de los subtítulos se ajustan mirándolos. Steven Universe ahora abre el episodio correcto."
+                                "versionCode":  11,
+                                "versionName":  "0.2.9",
+                                "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.9/nebula-0.2.9.apk",
+                                "sha256":  "fcfc44a79bfa9b93cbeb30d6e4188dd4228541562459a8593c1d35a0bbe005d8",
+                                "notes":  "Si el video que pone el servidor es de otro episodio, el reproductor lo nota por los subtítulos y ofrece ir al correcto. Si un servidor tiene el video dañado, ahora se pasa solo al siguiente en vez de quedarse sin poder verlo."
                             }
              },
     "domains":  {
