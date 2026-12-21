@@ -1,18 +1,18 @@
 {
     "apps":  {
                  "movy":  {
-                              "versionCode":  11,
-                              "versionName":  "0.2.9",
-                              "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.9/movy-0.2.9.apk",
-                              "sha256":  "462c78bf9f999061943709a5877c388b630182b02e057233086204262fea7649",
-                              "notes":  "Si el video que pone el servidor es de otro episodio, el reproductor lo nota por los subtítulos y ofrece ir al correcto. Si un servidor tiene el video dañado, ahora se pasa solo al siguiente en vez de quedarse sin poder verlo."
+                              "versionCode":  12,
+                              "versionName":  "0.2.10",
+                              "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.10/movy-0.2.10.apk",
+                              "sha256":  "0550e50659de8a2269b2fe774d66e3d457dc28b80b1be4d5caa3cf211026c768",
+                              "notes":  "Si el video se traba, el reproductor ahora lo nota antes y vuelve a pedir ese mismo trozo ahí mismo, así se recupera en unos segundos en vez de quedarse cargando medio minuto."
                           },
                  "nebula":  {
-                                "versionCode":  11,
-                                "versionName":  "0.2.9",
-                                "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.9/nebula-0.2.9.apk",
-                                "sha256":  "fcfc44a79bfa9b93cbeb30d6e4188dd4228541562459a8593c1d35a0bbe005d8",
-                                "notes":  "Si el video que pone el servidor es de otro episodio, el reproductor lo nota por los subtítulos y ofrece ir al correcto. Si un servidor tiene el video dañado, ahora se pasa solo al siguiente en vez de quedarse sin poder verlo."
+                                "versionCode":  12,
+                                "versionName":  "0.2.10",
+                                "apk":  "https://github.com/w3bp4r4d0x/nebula-firetv-updates/releases/download/v0.2.10/nebula-0.2.10.apk",
+                                "sha256":  "41f8740c2701eea62e44a0309bed76e50f5c2669241fa511b29fc25fb4f64363",
+                                "notes":  "Si el video se traba, el reproductor ahora lo nota antes y vuelve a pedir ese mismo trozo ahí mismo, así se recupera en unos segundos en vez de quedarse cargando medio minuto."
                             }
              },
     "domains":  {
